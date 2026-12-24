@@ -1,7 +1,7 @@
 
 
 type statusProps ={
-    status:String
+    status:'Loading'|'success'|'error'
 }
 function Status(props:statusProps) {
     let message;
