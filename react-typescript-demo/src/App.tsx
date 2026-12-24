@@ -1,4 +1,6 @@
 import Greet from "./components/Props/Greet"
+import Heading from "./components/Props/Heading"
+import Oscar from "./components/Props/Oscar"
 import Person from "./components/Props/Person"
 import PersonList from "./components/Props/PersonList"
 import Status from "./components/Props/Status"
@@ -22,11 +24,13 @@ function App() {
 
   return (
     <>
-    <Greet name="Jackson" messageCount={10} isLoggedIn={true}/>
+    <Greet name="Jackson"  isLoggedIn={true}/>
     <Person name={personName}/>
     <PersonList names={nameList}/>
 
     <Status status="Loading"/>
+    <Heading >Placeholder text</Heading>
+    <Oscar>Oscar goes to the market</Oscar>
     
     </>
   )
