@@ -1,3 +1,4 @@
+import Button from "./components/Props/Button"
 import Greet from "./components/Props/Greet"
 import Heading from "./components/Props/Heading"
 import Oscar from "./components/Props/Oscar"
@@ -31,7 +32,10 @@ function App() {
     <Status status="Loading"/>
     <Heading >Placeholder text</Heading>
     <Oscar>Oscar goes to the market</Oscar>
-    
+
+    <Button handleClick={()=>{
+      console.log("Button clicked")
+    }} />
     </>
   )
 }
