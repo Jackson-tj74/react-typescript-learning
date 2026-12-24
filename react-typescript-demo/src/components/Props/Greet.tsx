@@ -2,12 +2,19 @@
 
 type GreetProps={
   name:String,
-  messageCount: number
+  messageCount: number,
+  isLoggedIn: boolean
 }
 
 function Greet(props: GreetProps) {
   return (
-    <div>Wellcome {props.name}! have {props.messageCount} unreade messages</div>
+    <div>
+    <div>{props.isLoggedIn ? `Wellcome ${props.name}! have 
+    ${props.messageCount} unreade messages 
+    user isLoggedIn is equal ` :`wellcome guest`}</div>
+    
+    </div>
+   
   )
 }
 
