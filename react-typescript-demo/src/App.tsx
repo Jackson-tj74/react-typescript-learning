@@ -7,6 +7,7 @@ import Oscar from "./components/Props/Oscar"
 import Person from "./components/Props/Person"
 import PersonList from "./components/Props/PersonList"
 import LoggedIn from "./components/Props/state/LoggedIn"
+import User from "./components/Props/state/User"
 import Status from "./components/Props/Status"
 
 
@@ -47,6 +48,7 @@ function App() {
 
 
   <LoggedIn />
+  <User/>
 
     </>
   )
