@@ -1,6 +1,7 @@
 import Button from "./components/Props/Button"
 import Greet from "./components/Props/Greet"
 import Heading from "./components/Props/Heading"
+import Input from "./components/Props/Input"
 import Oscar from "./components/Props/Oscar"
 import Person from "./components/Props/Person"
 import PersonList from "./components/Props/PersonList"
@@ -33,9 +34,12 @@ function App() {
     <Heading >Placeholder text</Heading>
     <Oscar>Oscar goes to the market</Oscar>
 
-    <Button handleClick={()=>{
-      console.log("Button clicked")
+    <Button handleClick={(event,id)=>{
+      console.log("Button clicked",event,id)
     }} />
+
+    <Input value='' handleChange={event =>console.log(event)
+  }/>
     </>
   )
 }
