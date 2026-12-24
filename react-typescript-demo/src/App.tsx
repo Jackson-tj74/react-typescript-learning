@@ -1,6 +1,7 @@
 import Greet from "./components/Props/Greet"
 import Person from "./components/Props/Person"
 import PersonList from "./components/Props/PersonList"
+import Status from "./components/Props/Status"
 
 
 function App() {
@@ -24,6 +25,8 @@ function App() {
     <Greet name="Jackson" messageCount={10} isLoggedIn={true}/>
     <Person name={personName}/>
     <PersonList names={nameList}/>
+
+    <Status status="Loading"/>
     
     </>
   )
