@@ -6,6 +6,8 @@ type AuthUser={
 }
 function User() {
 const [user,setUser]=useState<AuthUser |null>(null)
+//when is type assertion inorder not checking if we are going to pass thing 
+//ucan use const [user,setUser]=useState<AuthUser>({}as AuthUser) but when there is no logout   then will not use to check type user?.name or other
 
 function handleLoggedIn(){
     setUser({
