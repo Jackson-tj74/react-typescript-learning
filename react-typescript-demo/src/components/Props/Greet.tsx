@@ -1,12 +1,13 @@
 
 
 type GreetProps={
-  name:String
+  name:String,
+  messageCount: number
 }
 
 function Greet(props: GreetProps) {
   return (
-    <div>Wellcome {props.name}! have 10 unreade messages</div>
+    <div>Wellcome {props.name}! have {props.messageCount} unreade messages</div>
   )
 }
 

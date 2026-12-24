@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-    <Greet name="Jackson"/>
+    <Greet name="Jackson" messageCount={10}/>
     </>
   )
 }
