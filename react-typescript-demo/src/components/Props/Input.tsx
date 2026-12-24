@@ -5,10 +5,10 @@ type InputProps={
    handleChange:(event:React.ChangeEvent<HTMLInputElement> ,id:number)=>void
 }
 
-function Input(props:InputProps) {
+function Input({value,handleChange}:InputProps) {
   return (
     <div>
-        <input type="text" value={props.value} onChange={()=>props.handleChange}/>
+        <input type="text" value={value} onChange={()=>handleChange}/>
     </div>
   )
 }

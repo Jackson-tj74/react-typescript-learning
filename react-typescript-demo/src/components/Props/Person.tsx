@@ -1,12 +1,5 @@
+import type { personProps } from "./Person.types"
 
-
-type personProps ={
-    name:{
-     firstName:string,
-     lastName:string
-    }
-    
-}
 
 function Person(props:personProps) {
   return (

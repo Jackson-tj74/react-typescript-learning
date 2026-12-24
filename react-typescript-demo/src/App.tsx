@@ -6,6 +6,7 @@ import Input from "./components/Props/Input"
 import Oscar from "./components/Props/Oscar"
 import Person from "./components/Props/Person"
 import PersonList from "./components/Props/PersonList"
+import LoggedIn from "./components/Props/state/LoggedIn"
 import Status from "./components/Props/Status"
 
 
@@ -43,6 +44,10 @@ function App() {
   }/>
 
   <Container styles={{border:"1 solid white",padding:"1rem"}}/>
+
+
+  <LoggedIn />
+
     </>
   )
 }

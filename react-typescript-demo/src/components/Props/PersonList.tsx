@@ -1,12 +1,8 @@
+import type { Name } from "./Person.types"
 
 
 type PersonListProps={
-    names:{
- 
-        firstName:string ,
-        lastName:String
-  
-    }[]
+    names:Name[]
 }
 function PersonList(props:PersonListProps) {
   return (
