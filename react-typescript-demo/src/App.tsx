@@ -1,4 +1,5 @@
 import Button from "./components/Props/Button"
+import Container from "./components/Props/Container"
 import Greet from "./components/Props/Greet"
 import Heading from "./components/Props/Heading"
 import Input from "./components/Props/Input"
@@ -40,6 +41,8 @@ function App() {
 
     <Input value='' handleChange={event =>console.log(event)
   }/>
+
+  <Container styles={{border:"1 solid white",padding:"1rem"}}/>
     </>
   )
 }
